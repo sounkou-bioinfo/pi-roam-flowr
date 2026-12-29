@@ -1,0 +1,8 @@
+{
+  "$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+  "name": "sounkou-bioinfo.flowr",
+  "version": "0.1.0",
+  "title": "flowR",
+  "description": "Composable R static dataflow analysis, backward program slicing, dependency inspection, and SVG dataflow graphics for Pi Roam powered by flowR.",
+  "requires": ["pi.harness"]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "pi-roam-flowr",
+  "version": "0.1.0",
+  "description": "Composable R static dataflow analysis, backward program slicing, dependency inspection, and SVG dataflow graphics for Pi Roam powered by flowR.",
+  "license": "GPL-3.0",
+  "keywords": ["pi-roam-plugin", "r", "flowr", "program-slicing", "static-analysis"],
+  "type": "module",
+  "exports": {
+    "./contract": "./contract.ts"
+  },
+  "dependencies": {
+    "@eagleoutice/flowr": "^2.17.24"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-roam": "^1.10.0"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-roam": "*"
+  }
+}
